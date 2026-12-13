@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  grid-template:
+    'header header' 80px
+    'sidebar content' 1fr
+    'footer footer' 80px / 300px 1fr;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.header,
+.sidebar,
+.content,
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #000;
+}
+
+.header {
+  grid-area: header;
+  background-color: #fff200;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: #f0e4b0;
+}
+
+.content {
+  grid-area: content;
+  background-color: #edd65e;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: #f8eab5;
+}
