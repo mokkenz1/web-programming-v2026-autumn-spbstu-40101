@@ -4,4 +4,49 @@
 
 body {
   margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 1px;
+  width: min(280px, 90vw);
+  margin: 0 auto 16px;
+  padding: 1px;
+  background-color: #444;
+}
+
+.cell {
+  aspect-ratio: 1;
+  background-color: #111;
+}
+
+.cell-i {
+  background-color: #00bcd4;
+}
+
+.cell-o {
+  background-color: #fbc02d;
+}
+
+.cell-t {
+  background-color: #8e24aa;
+}
+
+.cell-s {
+  background-color: #43a047;
+}
+
+.cell-z {
+  background-color: #e53935;
+}
+
+.cell-j {
+  background-color: #1e88e5;
+}
+
+.cell-l {
+  background-color: #fb8c00;
 }
