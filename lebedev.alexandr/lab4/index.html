@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторная работа 4</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Каталог одежды</h1>
+      <form class="item-form" data-testid="entity-form">
+        <label>ID <input name="id" type="number" min="1" required /></label>
+        <label>Название <input name="name" type="text" required /></label>
+        <label>
+          Размер
+          <select name="size">
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+          </select>
+        </label>
+        <button type="submit">Добавить товар</button>
+      </form>
+      <output class="message"></output>
+      <section
+        class="item-list"
+        data-testid="entity-list"
+        aria-label="Список товаров"
+      ></section>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
